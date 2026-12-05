@@ -32,4 +32,4 @@ The bot is engineered for speed and efficiency, allowing traders to execute inst
 Ready to start sniping? Get the latest stable version and binaries from the official releases page:
 
 👉 **[Download TON-Jetton-DEX-Sniper-Bot from Releases](../../releases)**
-                  
+                   
